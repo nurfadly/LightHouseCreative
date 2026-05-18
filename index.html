@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Lighthouse — a creative branding studio crafting bold identities and timeless design." />
+  <title>Lighthouse — Creative & Branding Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="home">
+  <!-- ============ HEADER / NAV ============ -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-wrap">
+      <a href="index.html" class="logo" aria-label="Lighthouse home">
+        <img src="lighthouse-logo.svg" alt="Lighthouse" class="logo-img" />
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <ul class="nav-list" id="navList">
+          <li><a href="services.html">Services</a></li>
+          <li><a href="work.html">Work</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <a href="contact.html" class="btn btn-primary nav-cta">Start a project</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <p class="eyebrow reveal">Creative & Branding Studio</p>
+        <h1 class="hero-title reveal">
+          We build <em>brands</em> people remember.
+        </h1>
+        <p class="hero-sub reveal">
+          A small studio with big ideas. We help ambitious companies craft identities,
+          experiences, and stories that stand out in a noisy world.
+        </p>
+        <div class="hero-actions reveal">
+          <a href="work.html" class="btn btn-primary">See our work</a>
+          <a href="contact.html" class="btn btn-ghost">Get in touch →</a>
+        </div>
+        <div class="hero-meta reveal">
+          <div><strong>120+</strong><span>Projects shipped</span></div>
+          <div><strong>40+</strong><span>Happy clients</span></div>
+          <div><strong>9</strong><span>Years in the craft</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CLIENT LOGOS ============ -->
+    <section class="clients" aria-label="Trusted by">
+      <div class="container">
+        <p class="clients-label">Trusted by teams at</p>
+        <div class="clients-row">
+          <span>NORTHWIND</span>
+          <span>Lumen&amp;Co</span>
+          <span>FIELDNOTES</span>
+          <span>Atlas/Type</span>
+          <span>OAKLEAF</span>
+          <span>Halcyon</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SERVICES TEASER ============ -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">What we do</p>
+          <h2>Services tailored for ambitious brands.</h2>
+          <p class="section-sub">
+            From the first sketch to the final pixel, we work end-to-end with founders
+            and in-house teams to shape brands that last.
+          </p>
+        </div>
+        <div class="grid services-grid">
+          <article class="service-card reveal">
+            <div class="service-num">01</div>
+            <h3>Brand Identity</h3>
+            <p>Logo systems, typography, color, and the rules that hold it all together.</p>
+          </article>
+          <article class="service-card reveal">
+            <div class="service-num">02</div>
+            <h3>Strategy & Naming</h3>
+            <p>Positioning, narrative, and names that feel inevitable in hindsight.</p>
+          </article>
+          <article class="service-card reveal">
+            <div class="service-num">03</div>
+            <h3>Digital & Web</h3>
+            <p>Beautifully crafted websites and product experiences, built to convert.</p>
+          </article>
+          <article class="service-card reveal">
+            <div class="service-num">04</div>
+            <h3>Packaging & Print</h3>
+            <p>Tactile, considered packaging and editorial design that ages well.</p>
+          </article>
+        </div>
+        <div class="center-cta reveal">
+          <a href="services.html" class="btn btn-ghost">Explore all services →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FEATURED WORK ============ -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Selected work</p>
+          <h2>A few projects we're proud of.</h2>
+        </div>
+        <div class="grid work-grid">
+          <a href="work-northwind.html" class="work-card reveal">
+            <div class="work-thumb work-thumb-1" aria-hidden="true"></div>
+            <div class="work-meta">
+              <span class="work-tag">Identity · Packaging</span>
+              <h3>Northwind Coffee</h3>
+              <p>A specialty roaster's bold rebrand, from beans to bags.</p>
+            </div>
+          </a>
+          <a href="work.html" class="work-card reveal">
+            <div class="work-thumb work-thumb-2" aria-hidden="true"></div>
+            <div class="work-meta">
+              <span class="work-tag">Strategy · Web</span>
+              <h3>Lumen &amp; Co</h3>
+              <p>Positioning and a new site for an emerging design-led studio.</p>
+            </div>
+          </a>
+        </div>
+        <div class="center-cta reveal">
+          <a href="work.html" class="btn btn-ghost">See more work →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TESTIMONIALS ============ -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Kind words</p>
+          <h2>What our clients say.</h2>
+        </div>
+        <div class="grid testimonial-grid">
+          <blockquote class="testimonial reveal">
+            <p>"Lighthouse didn't just design our brand — they helped us understand who we are. The work has held up beautifully."</p>
+            <footer>
+              <strong>Elena Brooks</strong>
+              <span>CEO, Northwind Coffee</span>
+            </footer>
+          </blockquote>
+          <blockquote class="testimonial reveal">
+            <p>"Sharp thinking, immaculate craft. They feel like an extension of our team, not an external agency."</p>
+            <footer>
+              <strong>Marcus Lee</strong>
+              <span>Founder, Lumen &amp; Co</span>
+            </footer>
+          </blockquote>
+          <blockquote class="testimonial reveal">
+            <p>"Every detail matters to them. Our new identity has transformed how customers perceive the brand."</p>
+            <footer>
+              <strong>Priya Anand</strong>
+              <span>Head of Marketing, Halcyon</span>
+            </footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CTA BAND ============ -->
+    <section class="cta-band">
+      <div class="container cta-band-inner reveal">
+        <div>
+          <p class="eyebrow eyebrow-light">Let's talk</p>
+          <h2>Have a project in mind?</h2>
+        </div>
+        <a href="contact.html" class="btn btn-light">Start a project →</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html" class="logo">
+          <img src="lighthouse-logo.svg" alt="Lighthouse" class="logo-img logo-img-footer" />
+        </a>
+        <p class="footer-tag">A creative & branding studio.</p>
+      </div>
+      <div>
+        <h4>Studio</h4>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="work.html">Work</a></li>
+          <li><a href="services.html">Services</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Connect</h4>
+        <ul>
+          <li><a href="mailto:hello@lighthouse.studio">Email</a></li>
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">LinkedIn</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Newsletter</h4>
+        <p>Occasional notes on craft and identity.</p>
+        <form class="newsletter" onsubmit="event.preventDefault(); this.querySelector('input').value=''; this.querySelector('.msg').textContent='Thanks — you’re in.';">
+          <input type="email" placeholder="you@studio.com" required />
+          <button type="submit" aria-label="Subscribe">→</button>
+          <span class="msg"></span>
+        </form>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span id="year"></span> Lighthouse Studio. All rights reserved.</p>
+      <p><a href="#">Privacy</a> · <a href="#">Terms</a> · <a href="admin/login.php" class="footer-admin-link">Sign in →</a></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
